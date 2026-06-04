@@ -11,12 +11,14 @@ return new class extends Migration
      */
     public function up(): void
     {
-        // database/migrations/xxxx_create_players_table.php
+        
         Schema::create('players', function (Blueprint $table) {
             $table->id();
             $table->string('name');
             $table->string('email')->unique();
             $table->string('phone')->nullable();
+            $table->string('password');          
+            $table->rememberToken();             
             $table->timestamps();
         });
     }

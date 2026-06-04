@@ -14,8 +14,8 @@ return new class extends Migration
         // database/migrations/xxxx_create_courts_table.php
         Schema::create('courts', function (Blueprint $table) {
             $table->id();
-            $table->string('name');              // e.g. "Court A", "Court B"
-            $table->string('type')->default('indoor'); // indoor / outdoor
+            $table->string('name');             
+            $table->string('type')->default('indoor'); 
             $table->decimal('rate_per_hour', 8, 2);
             $table->boolean('is_available')->default(true);
             $table->timestamps();

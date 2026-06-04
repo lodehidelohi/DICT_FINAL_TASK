@@ -11,7 +11,7 @@ return new class extends Migration
      */
     public function up(): void
     {
-        // database/migrations/xxxx_create_rentals_table.php
+       
         Schema::create('rentals', function (Blueprint $table) {
             $table->id();
             $table->foreignId('player_id')->constrained()->cascadeOnDelete();
@@ -19,7 +19,7 @@ return new class extends Migration
             $table->dateTime('rental_start');
             $table->dateTime('rental_end');
             $table->decimal('total_cost', 8, 2)->default(0);
-            $table->string('status')->default('active'); // active / done / cancelled
+            $table->string('status')->default('active'); 
             $table->timestamps();
         });
     }
